@@ -25,7 +25,6 @@
   </head>
   <body id="myPage" data-spy="scroll" data-target=".navbar" data-offset="60">
     <nav id="nav"></nav>
-
     <div class="jumbotron text-center">
       <h1>Community Association</h1>
     </div>
@@ -132,19 +131,21 @@
         <p>&nbsp;</p>
       </div>
     </div>
-    <footer id="footer"></footer>
-    <script>
-      fetch("nav.htm")
-        .then((res) => res.text())
-        .then((html) => {
-          document.getElementById("nav").innerHTML = html;
-        });
-      fetch("footer.htm")
-        .then((res) => res.text())
-        .then((html) => {
-          document.getElementById("footer").innerHTML = html;
-        })
-        .catch((err) => console.error("Nav load failed:", err));
-    </script>
+    <div class="row">
+      <footer id="footer"></footer>
+      <script>
+        fetch("nav.htm")
+          .then((res) => res.text())
+          .then((html) => {
+            document.getElementById("nav").innerHTML = html;
+          });
+        fetch("footer.htm")
+          .then((res) => res.text())
+          .then((html) => {
+            document.getElementById("footer").innerHTML = html;
+          })
+          .catch((err) => console.error("Nav load failed:", err));
+      </script>
+    </div>
   </body>
 </html>

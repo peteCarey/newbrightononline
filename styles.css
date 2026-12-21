@@ -4,6 +4,8 @@ body {
     sans-serif;
   line-height: 1.8;
   color: #818181;
+  padding-top: 70px;
+  background-color: #fff;
 }
 h2 {
   font-size: 24px;
@@ -27,8 +29,9 @@ h4 {
   font-family: Montserrat, sans-serif;
 }
 .container-fluid {
-  padding: 90px 90px;
+  padding: 60px 90px;
 }
+
 .bg-grey {
   background-color: #f6f6f6;
 }
@@ -118,6 +121,17 @@ footer .glyphicon {
   margin-bottom: 20px;
   color: #f4511e;
 }
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 50px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.form-group {
+  margin-bottom: 30px;
+}
+
 .slideanim {
   visibility: hidden;
 }

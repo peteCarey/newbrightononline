@@ -5,19 +5,40 @@
   border: 0;
   font-size: 12px !important;
   line-height: 1.42857143 !important;
-  letter-spacing: 4px;
+  letter-spacing: 2px;
   border-radius: 0;
   font-family: Montserrat, sans-serif;
 }
-.navbar li a,
-.navbar .navbar-brand {
+
+.navbar li a {
   color: #000000;
 }
+
+/* Centre the complete navigation menu */
+.navbar-collapse {
+  text-align: center;
+}
+
+.navbar-nav.navbar-center {
+  float: none !important;
+  display: inline-block !important;
+  margin: 0 auto !important;
+  vertical-align: top;
+}
+
+/* Keep all main menu items on one line */
+.navbar-nav.navbar-center > li {
+  float: left !important;
+  display: block;
+}
+
+/* Dropdown menu appearance */
 .navbar-nav li a:hover,
 .navbar-nav li.active a {
   color: #000000;
   background-color: #fdd9ce !important;
 }
+
 .navbar-default .navbar-toggle {
   border-color: transparent;
   color: #ffff00;
@@ -33,7 +54,31 @@
   color: #333;
 }
 
+body {
+  margin: 0;
+  padding-top: 100px;
+}
+
+.navbar {
+  margin-bottom: 0;
+}
+
+/* Mobile menu */
 @media (max-width: 767px) {
+  .navbar-nav.navbar-center {
+    display: block !important;
+    width: 100%;
+  }
+
+  .navbar-nav.navbar-center > li {
+    float: none !important;
+    display: block;
+  }
+
+  .navbar-collapse {
+    text-align: left;
+  }
+
   .navbar-default .navbar-nav .open .dropdown-menu > li > a {
     color: #333;
   }

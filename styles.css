@@ -176,4 +176,8 @@ footer .glyphicon {
   .logo {
     font-size: 150px;
   }
+  .container-fluid {
+    padding: 60px 50px;
+    text-align: center;
+  }
 }

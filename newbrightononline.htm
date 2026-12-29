@@ -25,17 +25,13 @@
   </head>
   <body id="myPage" data-spy="scroll" data-target=".navbar" data-offset="60">
     <nav id="nav"></nav>
-
     <div class="jumbotron text-center">
       <h1>New Brighton Online</h1>
       <p>Welcome</p>
     </div>
-
-    <!-- Container (About Section) -->
     <div id="about" class="container-fluid bg-grey">
         <div class="row text-center">
              <div class="col-sm-8 col-sm-offset-2">
-                
                 <div class="row">
                     <div class="col-sm-8">
                         <h2>About NEW BRIGHTON ONLINE</h2>
@@ -55,15 +51,13 @@
                             <a href="/login_register/registration.php">Get in Touch</a>
                         </button>
                     </div>
-       
                     <div class="col-sm-4">
                         <span class="glyphicon glyphicon-signal logo"></span>
                     </div>
                 </div>
             </div>
          </div>
-
-    <div class="container">
+    <div class="container-fluid">
       <h2>Local Scenes</h2>
       <div id="myCarousel" class="carousel slide" data-ride="carousel">
         <!-- Indicators -->
@@ -72,22 +66,18 @@
           <li data-target="#myCarousel" data-slide-to="1"></li>
           <li data-target="#myCarousel" data-slide-to="2"></li>
         </ol>
-
         <!-- Wrapper for slides -->
         <div class="carousel-inner">
           <div class="item active">
             <img src="beach1.JPG" alt="The Beach" style="width: 100%" />
           </div>
-
           <div class="item">
             <img src="lighthouse.JPG" alt="Lighthouse" style="width: 100%" />
           </div>
-
           <div class="item">
             <img src="beach2.JPG" alt="The beach again" style="width: 100%" />
           </div>
         </div>
-
         <!-- Left and right controls -->
         <a class="left carousel-control" href="#myCarousel" data-slide="prev">
           <span class="glyphicon glyphicon-chevron-left"></span>
@@ -99,51 +89,43 @@
         </a>
       </div>
     </div>
-
-    <div class="container-fluid bg-grey">
-      <div class="row">
-        <div class="col-sm-4">
-          <span class="glyphicon glyphicon-globe logo slideanim"></span>
+    <div id="about" class="container-fluid bg-grey">
+        <div class="row text-center">
+             <div class="col-sm-8 col-sm-offset-2"> 
+               <div class="row">
+                    <h2>Our Values</h2>
+                    <br />
+                    <h4>
+                        <strong>MISSION:</strong> Our mission is to help you enjoy New
+                        Brighton.
+                    </h4>
+                    <br />
+                    <p>
+                        <strong>VISION:</strong> Our vision is to promote and help New
+                        Brighton continuously improve, so that its at the forefront of UK
+                        holiday destinations.
+                    </p>
+                </div>
+            </div> 
         </div>
-        <div class="col-sm-8">
-          <h2>Our Values</h2>
-          <br />
-          <h4>
-            <strong>MISSION:</strong> Our mission is to help you enjoy New
-            Brighton.
-          </h4>
-          <br />
-          <p>
-            <strong>VISION:</strong> Our vision is to promote and help New
-            Brighton continuously improve, so that its at the forefront of UK
-            holiday destinations.
-          </p>
-        </div>
-      </div>
     </div>
     <footer id="footer"></footer>
-
     <script>
       document.addEventListener("DOMContentLoaded", function () {
         /* Smooth scrolling for navbar + footer links */
         const links = document.querySelectorAll(
           ".navbar a, footer a[href='#myPage']",
         );
-
         links.forEach(function (link) {
           link.addEventListener("click", function (event) {
             const hash = this.getAttribute("href");
-
             if (hash && hash.startsWith("#")) {
               const target = document.querySelector(hash);
-
               if (target) {
                 event.preventDefault();
-
                 target.scrollIntoView({
                   behavior: "smooth",
                 });
-
                 // Update URL hash after scrolling
                 history.pushState(null, "", hash);
               }
@@ -152,21 +134,16 @@
         });
         /* Slide-in animation on scroll */
         const slideElements = document.querySelectorAll(".slideanim");
-
         function handleScroll() {
           const winTop = window.scrollY + 600;
-
           slideElements.forEach(function (el) {
             const pos = el.getBoundingClientRect().top + window.scrollY;
-
             if (pos < winTop) {
               el.classList.add("slide");
             }
           });
         }
-
         window.addEventListener("scroll", handleScroll);
-
         // Run once on load in case elements are already in view
         handleScroll();
       });
